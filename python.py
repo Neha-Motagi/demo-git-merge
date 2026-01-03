@@ -6,8 +6,8 @@ def main():
     # You can also perform simple calculations:
     num1 = 10
     num2 = 5
-    Mul_result = num1 * num2
-    print(f"The Multiplication of {num1} and {num2} is: {Mul_result}")
+    Div_result = num1 / num2
+    print(f"The Division of {num1} and {num2} is: {Div_result}")
 
 if __name__ == "__main__":
     # This line ensures the main function runs when the script is executed.
