@@ -6,8 +6,8 @@ def main():
     # You can also perform simple calculations:
     num1 = 10
     num2 = 5
-    sum_result = num1 + num2
-    print(f"The sum of {num1} and {num2} is: {sum_result}")
+    sub_result = num1 - num2
+    print(f"The sub of {num1} and {num2} is: {sub_result}")
 
 if __name__ == "__main__":
     # This line ensures the main function runs when the script is executed.
