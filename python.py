@@ -4,8 +4,8 @@ def main():
     print("This is my first Python program.")
 
     # You can also perform simple calculations:
-    num1 = 15
-    num2 = 3
+    num1 = 20
+    num2 = 4
     Div_result = num1 / num2
     print(f"The Division of {num1} and {num2} is: {Div_result}")
 
